@@ -37,7 +37,8 @@ export default defineFibel({
     assetsPath: "/assets",
   },
   plugins: [
-    ...defaultPlugins(),
+    // The default layout of Fibel 0.12.0 ships without its column styles.
+    ...defaultPlugins({ layout: { reader: true } }),
     ...assistantPlugins,
     mcpPlugin(),
     imprintPlugin({ url: "https://impressum.valentin-kolb.com" }),

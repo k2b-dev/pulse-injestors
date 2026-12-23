@@ -39,6 +39,11 @@ if (process.env.FIBEL_AI_MODEL && !homeHtml.includes("data-fibel-assistant-open"
   failures.push("/en: missing configured documentation assistant");
 }
 
+const styles = await (await request("/_fibel/styles.css")).text();
+if (!homeHtml.includes("fibel-reader-grid") || !styles.includes(".fibel-reader-grid")) {
+  failures.push("/en: the desktop column layout has no styles");
+}
+
 const mcp = await app.fetch(
   new Request(new URL("/_fibel/mcp", siteUrl), {
     method: "POST",
