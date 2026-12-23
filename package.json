@@ -10,6 +10,6 @@
   },
   "type": "module",
   "dependencies": {
-    "@k2b/fibel": "0.7.6"
+    "@k2b/fibel": "0.12.0"
   }
 }

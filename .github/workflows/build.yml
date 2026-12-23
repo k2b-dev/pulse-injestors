@@ -132,7 +132,7 @@ jobs:
             'data-fibel-assistant-open' \
             /tmp/pulse-docs-home.html
           grep --fixed-strings --quiet \
-            'data-fibel-mcp-open' \
+            'data-agents-open' \
             /tmp/pulse-docs-home.html
           curl --fail --silent http://127.0.0.1:18081/sitemap.xml |
             grep --fixed-strings --quiet \
