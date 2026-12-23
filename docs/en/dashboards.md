@@ -1,16 +1,16 @@
 ---
 title: SQL query examples
-navTitle: Dashboards
+navTitle: SQL queries
 section: Reference
 order: 220
 description: Example SQL queries for Pulse ingestor resources and metric series.
-tags: [dashboards, query, examples]
-updated: 2026-10-29
+tags: [sql, query, examples]
+updated: 2026-12-23
 ---
 
 # SQL query examples
 
-Pulse uses SQL. The Dashboard DSL has been removed; SQL dashboards are planned in Pulse.
+Query Pulse data with SQL. Pulse has no dashboards of its own; build charts and overviews as pages in Cloud's Code app that read your Pulse base.
 
 Ingestors use stable resource keys for hosts, containers, VMs, filesystems, and endpoints. Dimensions identify bounded categories such as interface, environment, or Compose service. Query these identities instead of runtime container IDs or changing addresses.
 

@@ -18,7 +18,7 @@ Create one Pulse source per host and set **Expected data** after enrollment. Siz
 
 - [Getting started](docs/en/getting-started.md) and [unattended installation](docs/en/installation.md)
 - [Fleet rollout and sizing](docs/en/rollout.md)
-- [Alert SQL templates](docs/en/alerts.md) and [dashboard queries](docs/en/dashboards.md)
+- [Alert SQL templates](docs/en/alerts.md) and [SQL query examples](docs/en/dashboards.md)
 - [Operations](docs/en/operations.md), [configuration](docs/en/configuration.md), and [troubleshooting](docs/en/troubleshooting.md)
 - [Current readiness and verification gaps](PRODUCTION-READINESS.md)
 - [Full documentation](docs/en/index.md) and [telemetry contract](docs/metrics.md)
