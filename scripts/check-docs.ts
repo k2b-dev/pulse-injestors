@@ -30,6 +30,8 @@ for (const expected of [
   'href="/en/getting-started">Install</a>',
   'href="/en/modules">Modules</a>',
   "data-agents-open",
+  'src="/assets/logo.svg"',
+  'href="/assets/favicon.svg"',
 ]) {
   if (!homeHtml.includes(expected)) {
     failures.push(`/en: missing ${expected}`);
@@ -38,6 +40,9 @@ for (const expected of [
 if (process.env.FIBEL_AI_MODEL && !homeHtml.includes("data-fibel-assistant-open")) {
   failures.push("/en: missing configured documentation assistant");
 }
+
+// The link crawl below only follows href, so request the remaining brand files here.
+for (const path of ["/assets/logo.svg", "/assets/fonts/outfit-500.woff2"]) enqueue(path);
 
 const styles = await (await request("/_fibel/styles.css")).text();
 if (!homeHtml.includes("fibel-reader-grid") || !styles.includes(".fibel-reader-grid")) {
