@@ -29,7 +29,7 @@ for (const expected of [
   'href="/en">Home</a>',
   'href="/en/getting-started">Install</a>',
   'href="/en/modules">Modules</a>',
-  "data-fibel-mcp-open",
+  "data-agents-open",
 ]) {
   if (!homeHtml.includes(expected)) {
     failures.push(`/en: missing ${expected}`);
