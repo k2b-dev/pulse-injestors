@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "pulse-injestors": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "87874702a8f49a80526a779f6a1662d94c903502731ab530b06108b0321c71a5"
+    }
+  }
+}
